@@ -1,1 +1,1 @@
- ## **Copyright ©2017 Starrier All Rights Reserved.**
+ **Copyright ©2017 Starrier All Rights Reserved.**
