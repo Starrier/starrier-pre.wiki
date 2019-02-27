@@ -1,8 +1,8 @@
 # Algorithm
 
-## CODEVS:http://codevs.cn/
+## CODEVS
 
-> This is the initial choice of algorithm database.
+> This is the initial choice of [algorithm database](http://codevs.cn/).
 
 ### Participants in the plan:
  
@@ -15,5 +15,12 @@
 |晋升	|	|	|0.5h|	1h|	2h|
 |天梯	|青铜|	白银	|黄金|||
 |	|1day	|3day|	1month|||
+
+## LeetCode
+
+> [LeetCOde](https://leetcode.com/)
+
+| type | Easy | Medium | Hard |
+| 标准 | 0.5 H | 0.5 H | 1 H |
 
 **Note**: The specific implementation of the corresponding algorithm can be found in [this repository](https://github.com/Starriers/CodeCombat)
