@@ -21,6 +21,7 @@
 > [LeetCOde](https://leetcode.com/)
 
 | type | Easy | Medium | Hard |
+| --- | --- | --- | --- |
 | 标准 | 0.5 H | 0.5 H | 1 H |
 
 **Note**: The specific implementation of the corresponding algorithm can be found in [this repository](https://github.com/Starriers/CodeCombat)
