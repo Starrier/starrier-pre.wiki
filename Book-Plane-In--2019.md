@@ -8,6 +8,9 @@
  4. 《剑指 Offer：第二版》
  5. 《Sping 技术内幕：深入解析 Spring 架构与设计原理》
  6. 《重新定义 Spring Cloud 》
+ 7. 《Netty 权威指南》
+ 8. 《Netty 进阶之路》
+ 9. 《Netty 实战》
 
 ### 1. 《实战 Java 虚拟机: JVM 故障诊断与性能优化》
 
