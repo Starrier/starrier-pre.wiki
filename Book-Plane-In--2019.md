@@ -7,6 +7,7 @@
  3. 《MyBatis 技术内幕》
  4. 《剑指 Offer：第二版》
  5. 《Sping 技术内幕：深入解析 Spring 架构与设计原理》
+ 6. 《重新定义 Spring Cloud 》
 
 ### 1. 《实战 Java 虚拟机: JVM 故障诊断与性能优化》
 
@@ -49,9 +50,9 @@
 
 >Begin: 2019/2/18
 
- - [ ] 1. Spring 的设计理念和整体架构
- - [ ] 2. Spring Framework 的核心：IoC 容器的实现
- - [ ] 3. Spring AOP 的实现
+ - [x] 1. Spring 的设计理念和整体架构
+ - [x] 2. Spring Framework 的核心：IoC 容器的实现
+ - [x] 3. Spring AOP 的实现
  - [ ] 4. Spring MVC 与 Web 环境
  - [ ] 5. 数据库操作组件的实现
  - [ ] 6. Spring 事务处理的实现
@@ -60,5 +61,7 @@
  - [ ] 9. Spring DM 模块的设计与实现
  - [ ] 10. Spring Flex 的设计与实现
  
+### 6. 《重新定义 Spring Cloud》
 
+> **This has been done！**
  
