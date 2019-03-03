@@ -32,10 +32,18 @@ Modify [Starrier](https://github.com/Starrier/Starrier)
 
 ### **217-12-25**
 
-> **When I first came into contact with Android, found it interesting.I did a little [project](https://github.com/Starrier/SecondCup) with [Sunnny](https://github.com/Sunniery).At the beginning, we had an idea to finish online, but we were limited to our own abilities, so we just go to know it, and then, i re-build a new [repo.](https://github.com/Starrier/Coffee) and planned to re-develop it with some new technology, but i ran aground because i lost my initial passion.**
+> **When I first came into contact with Android, found it interesting.I did a little [project](https://github.com/Starrier/SecondCup) with [**Sunnny**](https://github.com/Sunniery).At the beginning, we had an idea to finish online, but we were limited to our own abilities, so we just go to know it, and then, i re-build a new [repo.](https://github.com/Starrier/Coffee) and planned to re-develop it with some new technology, but i ran aground because i lost my initial passion.**
 
 ![coffee](https://github.com/Starrier/Configure/blob/master/images/coffe.png?raw=true)
 
 When I first touch programming, I did not like them at all.The complicated syntax of C/C++ bothered me.But after doing these little demo, I slowly started to like the front-end, because i can design my favorite page style, it makes me happy.
  
+## **2018-2-25**
+
+> **I come into contact with Java EE, but i found a lot of prombles with traditional JSP development while i learned. Therefor i chose the SSM(Spring Spring MVC MyBatis), and developed it with three other partners([**Sunny**](https://github.com/Sunniery),[**GitHuB-wangdongmei**](https://github.com/GitHuB-wangdongmei),[**EVandAK**](https://github.com/EVandAK))**
+
+## **2019-2-28**
+
+> **Last year, i read a book about Netty.In order to let myself not forget much in the future, i decided to use Netty to make a little [demo](https://github.com/Starrier/NettyFlower).**
+
 The reposity [Starrier](https://github.com/Starrier/Starrier) created with Node and Express in 0.0.1-SNAPSHOT
