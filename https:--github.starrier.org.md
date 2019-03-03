@@ -1,3 +1,44 @@
 # [github.starrier.org](https://github.starrier.org)
 
 This is the blog with Hexo, recode what i have learned.
+
+# Redis
+
+## Redis 
+
+> **An in-depth understanding of the principles of implementation**
+ 1. String
+
+# Netty
+
+ 1. [Reactor theread model](https://github.starrier.org/2019/03/03/netty-reactor/)
+ 2. Netty thread model
+
+# Spring Cloud
+
+ 1. Spring Cloud Greenwich changes.
+
+## Spring Cloud Hystrix
+
+ 1. `@EnableHystrix` and `@EnableCurcuitBreaker`
+ 2. `@HystrixCommand`
+
+## Spring Cloud Zuul
+
+## Spring Cloud Gateway
+
+## Spring Cloud Config
+
+## Spring Cloud OpenFeign
+
+## Spring Cloud Stream
+
+
+
+# MyBatis
+
+# Guava
+
+# Linux
+
+ 1.[command - ps](https://github.starrier.org/2019/02/22/linux-command-ps/)
