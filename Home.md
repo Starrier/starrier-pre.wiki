@@ -8,7 +8,7 @@ Welcome to the Starrier wiki!
 
 > **i officially joined GitHub, as a member of this open source community**.
 
-![Starrier-Join-GitHub](https://github.com/Starrier/Configure/blob/master/images/Starrier-Create-Organization.png?raw=true)
+![Starrier-Join-GitHub](https://github.com/Starrier/Configure/blob/master/images/Starrier-Join-GitHub.png?raw=true)
 
 ### **2017-7-15**
 
