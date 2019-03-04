@@ -42,3 +42,7 @@ This is the blog with Hexo, recode what i have learned.
 # Linux
 
  1.[command - ps](https://github.starrier.org/2019/02/22/linux-command-ps/)
+
+# MySQL
+
+ 1. 
