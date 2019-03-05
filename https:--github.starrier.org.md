@@ -33,10 +33,6 @@ This is the blog with Hexo, recode what i have learned.
 
 ## Spring Cloud Stream
 
-
-
-# MyBatis
-
 # Guava
 
 # Linux
@@ -46,3 +42,13 @@ This is the blog with Hexo, recode what i have learned.
 # MySQL
 
  1. 
+
+# MyBatis
+
+## 核心处理层
+
+# Git
+ 
+ 1. [git-cherry-pick]()
+ 2. [git-reset]()
+ 3. [git-rebase]()
