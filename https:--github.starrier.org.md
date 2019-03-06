@@ -52,3 +52,13 @@ This is the blog with Hexo, recode what i have learned.
  1. [git-cherry-pick]()
  2. [git-reset]()
  3. [git-rebase]()
+ 4. [git-log]()
+
+# Software
+
+## Design Pattern
+
+## 领域驱动
+
+# **Note**: fastJson
+
