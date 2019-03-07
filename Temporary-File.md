@@ -1,0 +1,3 @@
+@RequestParam注解是获取静态URL传入的参数
+
+@PathVariable是获取请求路径中的变量作为参数
