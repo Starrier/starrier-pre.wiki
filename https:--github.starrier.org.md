@@ -4,7 +4,7 @@ This is the blog with Hexo, recode what i have learned.
 
 # Redis
 
-## Redis 
+## Redis Basic Data Struct
 
 > **An in-depth understanding of the principles of implementation**
  1. String
@@ -62,3 +62,13 @@ This is the blog with Hexo, recode what i have learned.
 
 # **Note**: fastJson
 
+# Vue
+
+## Basic
+
+ 1. Vue 项目的新建
+ 2. 
+
+## Vuex
+
+ 1. 什么是 vuex
