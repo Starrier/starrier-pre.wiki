@@ -42,6 +42,8 @@ Url
 
 Java Session Cookie 操作
 
+[JVM G1 GC](https://blog.csdn.net/coderlius/article/details/79272773)
+
 
 
 
