@@ -24,4 +24,4 @@
 | --- | --- | --- | --- |
 | 标准 | 0.5 H | 0.5 H | 1 H |
 
-**Note**: The specific implementation of the corresponding algorithm can be found in [this repository](https://github.com/Starriers/CodeCombat)
+**Note**: The specific implementation of the corresponding algorithm can be found in [this repository](https://github.com/Starriers/CodeCombat/tree/master/Algorithm/src/main/java/org/starrier/codecombat)
