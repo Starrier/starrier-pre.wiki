@@ -11,6 +11,8 @@
  7. 《Netty 权威指南》
  8. 《Netty 进阶之路》
  9. 《Netty 实战》
+ 10. 《深入理解 JVM & G1 GC》
+ 11. 《单页 Web 应用：JavaScript 从前端到后端》
 
 ### 1. 《实战 Java 虚拟机: JVM 故障诊断与性能优化》
 
@@ -67,4 +69,8 @@
 ### 6. 《重新定义 Spring Cloud》
 
 > **This has been done！**
+
+### 《单页 Web 应用：JavaScript 从前端到后端》
+
+> start:**2019-3-14**
  
