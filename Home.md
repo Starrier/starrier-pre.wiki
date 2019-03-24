@@ -62,4 +62,8 @@ I wish i cloud do some more personalized plugins, and this is just my first step
 
 ![VS-CODE-MANAGE](https://github.com/Starrier/Configure/blob/master/images/VS-manager.png?raw=true)
 
+## **2019-3-24**
+
+> **[starrier.net](https://www.starrier.net) released on V1.0.0, which had been down for a long time. And the next release is comming soon**
+
 The reposity [Starrier](https://github.com/Starrier/Starrier) created with Node and Express in 0.0.1-SNAPSHOT
