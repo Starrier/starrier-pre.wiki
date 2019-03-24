@@ -66,4 +66,8 @@ I wish i cloud do some more personalized plugins, and this is just my first step
 
 > **[starrier.net](https://www.starrier.net) released on V1.0.0, which had been down for a long time. And the next release is comming soon**
 
+Tody, i hava deploy my own gitlab
+
+![gitlab.starrier.org](https://github.com/Starrier/Configure/blob/master/images/gitlab.starrier.org.png)
+
 The reposity [Starrier](https://github.com/Starrier/Starrier) created with Node and Express in 0.0.1-SNAPSHOT
