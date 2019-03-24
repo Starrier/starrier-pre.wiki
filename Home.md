@@ -66,7 +66,7 @@ I wish i cloud do some more personalized plugins, and this is just my first step
 
 > **[starrier.net](https://www.starrier.net) released on V1.0.0, which had been down for a long time. And the next release is comming soon**
 
-Tody, i hava deploy my own gitlab. I will use domain [gitlab.starrier.org](https://gitlab.starrier.org) in the future, and now, just use ip,http://119.23.184.82.
+Tody, i hava deploy my own gitlab. I will use domain [gitlab.starrier.org](https://gitlab.starrier.org) in the future, and now, just use ip.
 
 ![gitlab.starrier.org](https://github.com/Starrier/Configure/blob/master/images/gitlab.starrier.org.png)
 
