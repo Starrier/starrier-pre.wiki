@@ -20,13 +20,13 @@ Modify [Starrier](https://github.com/Starrier/Starrier)
 
 ### **2017-9-16**
 
-> **For the first time, i started my own development with Visual Studio.Developing a small blog using ASP.NET.Beacuse of my limited technology, i simplified it, so the final release was very simple, and it is still running on [starrier.net](http://www.starrier.net)**
+> **For the first time, i started my own development with Visual Studio.Developing a small blog using **ASP.NET**. Because of my limited technology, i simplified it, so the final release was very simple, and it is still running on [starrier.net](http://www.starrier.net)**
 
 ![starrier.net](https://github.com/Starrier/Configure/blob/master/images/net.starrier.png?raw=true)
 
 ### **2017-9-21**
 
-> **In the same month, a [website](https://github.com/Starrier/www.starrier.org) was started for shaing personal technical articles about recording what i have learned, but soon after it was crashed beacuse of some traffic prombles.And the domain name is still used**.
+> **In the same month, a [website](https://github.com/Starrier/www.starrier.org) was started for sharing personal technical articles about recording what i have learned, but soon after it was crashed because of some traffic problems. And the domain name is still used**.
 
 ![starrier.org](https://github.com/Starrier/Configure/blob/master/images/org.starrier.png?raw=true)
 
@@ -46,11 +46,11 @@ When I first touch programming, I did not like them at all.The complicated synta
 
 ## **2018-2-25**
 
-> **I come into contact with Java EE, but i found a lot of prombles with traditional JSP development while i learned. Therefor i chose the SSM(Spring Spring MVC MyBatis), and developed it with three other partners([**Sunny**](https://github.com/Sunniery),[**GitHuB-wangdongmei**](https://github.com/GitHuB-wangdongmei),[**EVandAK**](https://github.com/EVandAK))**
+> **I come into contact with Java EE, but i found a lot of problems with traditional JSP development while i learned. Therefor i chose the SSM(Spring SpringMVC MyBatis), and developed it with three other partners([**Sunny**](https://github.com/Sunniery),[**GitHuB-wangdongmei**](https://github.com/GitHuB-wangdongmei),[**EVandAK**](https://github.com/EVandAK))**
 
 ## **2019-2-28**
 
-> **Last year, i read a book about Netty.In order to let myself not forget much in the future, i decided to use Netty to make a little [demo](https://github.com/Starrier/NettyFlower).**
+> **Last year, i read a book about Netty. In order to let myself not forget much in the future, i decided to use Netty to make a little [demo](https://github.com/Starrier/NettyFlower).**
 
 ## **2019-3-8**
 
@@ -58,16 +58,16 @@ When I first touch programming, I did not like them at all.The complicated synta
 
 ![VS-CODE-PLUGIN](https://github.com/Starrier/Configure/blob/master/images/VS-Starrier.png?raw=true)
 
-I wish i cloud do some more personalized plugins, and this is just my first step right now.
+I wish i could do some more personalized plugins, and this is just my first step right now.
 
 ![VS-CODE-MANAGE](https://github.com/Starrier/Configure/blob/master/images/VS-manager.png?raw=true)
 
 ## **2019-3-24**
 
-> **[starrier.net](https://www.starrier.net) released on V1.0.0, which had been down for a long time. And the next release is comming soon**
+> **[starrier.net](https://www.starrier.net) released on V1.0.0, which had been down for a long time. And the next release is coming soon**
 
-Tody, i hava deploy my own gitlab. I will use domain [gitlab.starrier.org](https://gitlab.starrier.org) in the future, and now, just use ip.
+Today, i have deployed my own gitLab. I will use domain [gitlab.starrier.org](https://gitlab.starrier.org) in the future, and now, just using IP.
 
 ![gitlab.starrier.org](https://github.com/Starrier/Configure/blob/master/images/gitlab.starrier.org.png)
 
-The reposity [Starrier](https://github.com/Starrier/Starrier) created with Node and Express in 0.0.1-SNAPSHOT
+The repository [Starrier](https://github.com/Starrier/Starrier) created with Node and Express in 0.0.1-SNAPSHOT
