@@ -1,6 +1,6 @@
 # Book
 
-> **This is my book plan list for 2019.**
+> **This is my book plan list for 2019. I have been read when i listed them, all the books follow.**
 
  1. 《实战 Java 虚拟机: JVM 故障诊断与性能优化》
  2. 《Java 函数式编程》
@@ -20,7 +20,13 @@
  16. 《MySQL 是怎样运行的：从根儿上理解 MySQL》
  17. 《Netty 入门与实战：仿写微信 IM 即时通讯系统》
  18. 《深入理解 ElasticSearch》（第二版）
-
+ 19. 《Node.js 实战》 使用 Egg.js+Vue.js+Docker..
+ 20. 《自己动手写 Docker》
+ 21. 《零基础学习 Kotlin》
+ 22. 《Kotlin 实战》
+ 23. 《Python 高效开发实战》 
+ 24. 《互联网企业容器技术实战》
+ 
 ### 1. 《实战 Java 虚拟机: JVM 故障诊断与性能优化》
 
 > Begin: **2019/2/9**
